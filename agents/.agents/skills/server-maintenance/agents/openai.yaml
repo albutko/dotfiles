@@ -1,0 +1,4 @@
+interface:
+  display_name: "Server Maintenance"
+  short_description: "Diagnose memory pressure and clean stale dev resources"
+  default_prompt: "Use $server-maintenance to inspect this development server and clean up confirmed stale resources."
