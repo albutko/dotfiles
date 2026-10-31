@@ -1,0 +1,3 @@
+interface:
+  display_name: "Trace Code Flow"
+  short_description: "Explain execution paths and decision ownership"
